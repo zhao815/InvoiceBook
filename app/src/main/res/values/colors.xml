@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 浅色：Material 3 surface 底 / 品牌橙作 primary（白字对比度 ≥4.5:1） -->
+    <color name="bg">#FEF7FF</color>
+    <color name="accent">#A95500</color>
+    <color name="on_accent">#FFFFFF</color>
+</resources>
